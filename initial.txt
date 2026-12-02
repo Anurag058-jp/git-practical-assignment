@@ -1,1 +1,2 @@
 This is my initial Git assignment file.
+im making changes to the file through GitHub
