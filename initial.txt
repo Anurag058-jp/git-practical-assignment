@@ -4,3 +4,4 @@ Soft reset demonstration
 First selectively staged change.
 Second selectively staged change.
 Modification made on branch b1.
+Modification made on branch b2
