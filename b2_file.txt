@@ -1,1 +1,2 @@
 Modification made on branch b2
+Modified during the complex Git exercise.

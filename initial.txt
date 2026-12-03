@@ -7,3 +7,5 @@ Modification made on branch b1.
 Modification made on branch b2
 Modification made on branch b2
 Addition modification from branch b3.
+Selective staging demonstration.
+Stash conflict target: original version.
