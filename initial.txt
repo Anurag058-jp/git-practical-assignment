@@ -3,3 +3,4 @@ im making changes to the file through GitHub
 Soft reset demonstration
 First selectively staged change.
 Second selectively staged change.
+Modification made on branch b1.
