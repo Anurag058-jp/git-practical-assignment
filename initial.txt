@@ -1,7 +1,9 @@
-This is my initial Git assignment file.
+This is the version modified on branch b3.
 im making changes to the file through GitHub
 Soft reset demonstration
 First selectively staged change.
 Second selectively staged change.
 Modification made on branch b1.
 Modification made on branch b2
+Modification made on branch b2
+Addition modification from branch b3.
