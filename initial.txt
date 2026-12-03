@@ -1,3 +1,5 @@
 This is my initial Git assignment file.
 im making changes to the file through GitHub
 Soft reset demonstration
+First selectively staged change.
+Second selectively staged change.
