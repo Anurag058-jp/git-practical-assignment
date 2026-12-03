@@ -8,4 +8,4 @@ Modification made on branch b2
 Modification made on branch b2
 Addition modification from branch b3.
 Selective staging demonstration.
-Stash conflict target: committed main version.
+Stash conflict target: resolved after stash application.
